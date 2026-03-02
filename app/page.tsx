@@ -11,19 +11,19 @@ import { CTAFinal } from "@/components/landing/cta-final";
 import { Footer } from "@/components/landing/footer";
 
 export default function Home() {
-  return (
-    <div className="min-h-screen">
-      <Header />
-      <Hero />
-      <LogoCloud />
-      <HowItWorks />
-      <BentoFeatures />
-      <Stats />
-      <Testimonials />
-      <Pricing />
-      <FAQ />
-      <CTAFinal />
-      <Footer />
-    </div>
-  );
+	return (
+		<div className="min-h-screen">
+			<Header />
+			<Hero />
+			{/* <LogoCloud /> */}
+			<HowItWorks />
+			<BentoFeatures />
+			{/* <Stats /> */}
+			{/* <Testimonials /> */}
+			{/* <Pricing /> */}
+			<FAQ />
+			<CTAFinal />
+			<Footer />
+		</div>
+	);
 }
