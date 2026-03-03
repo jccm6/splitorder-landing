@@ -2,6 +2,7 @@ import { ArrowRight, Play, Users } from "lucide-react";
 import { AnimatedGradientText } from "@/components/ui/animated-gradient-text";
 import { BorderBeam } from "@/components/ui/border-beam";
 import { DotPattern } from "@/components/ui/dot-pattern";
+import { APP_LOGIN_URL, DEMO_URL } from "@/lib/seo";
 import Image from "next/image";
 
 export function Hero() {
@@ -20,50 +21,63 @@ export function Hero() {
 
 				{/* Headline */}
 				<h1 className="max-w-4xl text-center text-5xl font-extrabold leading-[1.1] tracking-tight text-slate-900 md:text-6xl lg:text-[64px]">
-					Divide cuentas.
+					Software para dividir cuentas en restaurantes.
 					<br />
-					Multiplica experiencias.
+					Menú digital QR para Chile.
 				</h1>
 
 				{/* Subline */}
 				<p className="max-w-175 text-center text-lg leading-relaxed text-slate-500 md:text-xl">
-					El sistema todo-en-uno que permite a tus comensales pedir desde su celular, dividir la cuenta al instante y a ti gestionar todo en tiempo real.
+					SplitOrder permite pedidos por QR en mesa, cuenta separada por comensal y gestión en tiempo real para restaurantes en Chile. Reduce errores y acelera cada servicio.
 				</p>
 
 				{/* CTAs */}
-				{/* <div className="flex flex-col items-center gap-4 sm:flex-row">
+				<div className="flex flex-col items-center gap-4 sm:flex-row">
 					<a
-						href="#"
+						href={DEMO_URL}
 						className="flex items-center gap-2 rounded-[10px] bg-teal-700 px-8 py-4 text-base font-semibold text-white shadow-[0_4px_16px_rgba(15,118,110,0.25)] transition-all hover:bg-teal-800 hover:shadow-[0_6px_20px_rgba(15,118,110,0.35)]"
+						data-analytics-event="cta_demo_click"
 					>
-						Comenzar Gratis
+						Agendar demo
 						<ArrowRight className="h-4.5 w-4.5" />
 					</a>
 					<a
-						href="#"
+						href={APP_LOGIN_URL}
+						target="_blank"
+						rel="noopener noreferrer"
 						className="flex items-center gap-2 rounded-[10px] border-[1.5px] border-gray-200 bg-white px-8 py-4 text-base font-semibold text-slate-900 transition-all hover:border-gray-300 hover:bg-gray-50"
 					>
-						Ver Demo
+						Ver plataforma
 						<Play className="h-4.5 w-4.5" />
 					</a>
-				</div> */}
+				</div>
 
 				{/* Screenshot Placeholder */}
 				<div className="relative mt-4 w-full max-w-250 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-[0_20px_60px_-10px_rgba(15,118,110,0.125),0_8px_24px_-4px_rgba(15,23,42,0.06)]">
 					<div className="relative h-75 sm:h-100 md:h-125 lg:h-145">
 						<picture>
 							{/* <source media="(max-width: 640px)" srcSet="/dashboard-mobile.png" /> */}
-							<Image src="/dashboard-desktop.png" alt="Hero Screenshot" fill className="object-cover" />
+							<Image
+								src="/dashboard-desktop.png"
+								alt="Dashboard de SplitOrder con menú digital QR, gestión de mesas y división de cuentas para restaurantes"
+								fill
+								className="object-cover"
+								priority
+							/>
 						</picture>
 					</div>
 					<BorderBeam size={200} duration={8} colorFrom="#0F766E" colorTo="#5EEAD4" borderWidth={2} />
 				</div>
 
 				{/* Trust Row */}
-				{/* <div className="flex items-center gap-2 pt-5">
-					<Users className="h-4 w-4 text-slate-400" />
-					<p className="text-sm text-slate-400">Usado por +200 restaurantes en Latinoamérica</p>
-				</div> */}
+				<div className="flex flex-wrap items-center justify-center gap-4 pt-5 text-sm text-slate-500">
+					<div className="flex items-center gap-2">
+						<Users className="h-4 w-4 text-slate-400" />
+						<p>Usado por restaurantes independientes y cadenas</p>
+					</div>
+					<span className="hidden text-slate-300 md:inline">|</span>
+					<p>Soporte comercial: ventas@splitorder.cl</p>
+				</div>
 			</div>
 		</section>
 	);

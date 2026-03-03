@@ -1,29 +1,7 @@
 "use client";
 
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-
-const faqs = [
-	{
-		q: "¿Necesito instalar alguna app?",
-		a: "No. SplitOrder funciona 100% en el navegador. Tus comensales solo necesitan escanear el QR con la cámara de su celular.",
-	},
-	{
-		q: "¿Cuánto tiempo toma configurar SplitOrder?",
-		a: "Menos de 2 minutos. Agregas tus mesas y tu menú, y listo. Puedes empezar a recibir pedidos de inmediato.",
-	},
-	{
-		q: "¿Funciona con mi sistema POS actual?",
-		a: "SplitOrder es un sistema independiente.",
-	},
-	{
-		q: "¿Puedo cancelar en cualquier momento?",
-		a: "Sí, puedes cancelar tu suscripción cuando quieras. Sin contratos, sin penalizaciones. Tu data se mantiene disponible por 30 días.",
-	},
-	{
-		q: "¿Qué pasa si mis comensales no tienen internet o no tienen celular?",
-		a: "Tu equipo siempre puede tomar pedidos manualmente y añadirlo al sistema desde el panel.",
-	},
-];
+import { FAQ_ITEMS } from "@/lib/faq";
 
 export function FAQ() {
 	return (
@@ -37,10 +15,10 @@ export function FAQ() {
 
 				{/* Accordion */}
 				<Accordion type="single" collapsible className="w-full">
-					{faqs.map((faq, i) => (
+					{FAQ_ITEMS.map((faq, i) => (
 						<AccordionItem key={i} value={`item-${i}`} className="border-b border-gray-200">
-							<AccordionTrigger className="py-5 text-base font-semibold text-slate-900 hover:no-underline">{faq.q}</AccordionTrigger>
-							<AccordionContent className="text-[15px] leading-relaxed text-slate-500">{faq.a}</AccordionContent>
+							<AccordionTrigger className="py-5 text-base font-semibold text-slate-900 hover:no-underline">{faq.question}</AccordionTrigger>
+							<AccordionContent className="text-[15px] leading-relaxed text-slate-500">{faq.answer}</AccordionContent>
 						</AccordionItem>
 					))}
 				</Accordion>

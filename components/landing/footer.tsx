@@ -1,24 +1,23 @@
-import { Twitter, Instagram, Linkedin } from "lucide-react";
-
 const columns = [
 	{
 		title: "Producto",
-		links: ["Características", "Precios", "Changelog"],
+		links: [
+			{ label: "Cómo funciona", href: "/#como-funciona" },
+			{ label: "Características", href: "/#caracteristicas" },
+			// { label: "Precios", href: "/#precios" },
+			{ label: "FAQ", href: "/#faq" },
+		],
 	},
-	// {
-	// 	title: "Empresa",
-	// 	links: ["Sobre nosotros", "Blog", "Contacto"],
-	// },
-	// {
-	// 	title: "Legal",
-	// 	links: ["Privacidad", "Términos", "Cookies"],
-	// },
-];
-
-const socials = [
-	{ icon: Twitter, label: "Twitter" },
-	{ icon: Instagram, label: "Instagram" },
-	{ icon: Linkedin, label: "LinkedIn" },
+	{
+		title: "Contacto",
+		links: [
+			{
+				label: "Agendar demo",
+				href: "mailto:ventas@splitorder.cl?subject=Agendar%20demo%20SplitOrder",
+			},
+			{ label: "Iniciar sesión", href: "https://app.splitorder.cl" },
+		],
+	},
 ];
 
 export function Footer() {
@@ -44,8 +43,14 @@ export function Footer() {
 							<div key={col.title} className="flex flex-col gap-4">
 								<p className="text-sm font-semibold text-white">{col.title}</p>
 								{col.links.map((link) => (
-									<a key={link} href="#" className="text-sm text-slate-400 transition-colors hover:text-white">
-										{link}
+									<a
+										key={link.label}
+										href={link.href}
+										className="text-sm text-slate-400 transition-colors hover:text-white"
+										rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+										target={link.href.startsWith("http") ? "_blank" : undefined}
+									>
+										{link.label}
 									</a>
 								))}
 							</div>
@@ -59,13 +64,7 @@ export function Footer() {
 				{/* Bottom */}
 				<div className="flex flex-col items-center justify-between gap-4 md:flex-row">
 					<p className="text-[13px] text-slate-500">© 2026 SplitOrder. Todos los derechos reservados.</p>
-					{/* <div className="flex items-center gap-4">
-						{socials.map((s) => (
-							<a key={s.label} href="#" aria-label={s.label} className="text-slate-500 transition-colors hover:text-white">
-								<s.icon className="h-4.5 w-4.5" />
-							</a>
-						))}
-					</div> */}
+					<p className="text-[13px] text-slate-500">Soporte comercial: ventas@splitorder.cl</p>
 				</div>
 			</div>
 		</footer>

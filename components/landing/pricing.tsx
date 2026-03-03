@@ -1,4 +1,5 @@
 import { Check } from "lucide-react";
+import { APP_LOGIN_URL, DEMO_URL } from "@/lib/seo";
 
 const tiers = [
   {
@@ -13,6 +14,7 @@ const tiers = [
       "1 usuario administrador",
     ],
     cta: "Empezar Gratis",
+    href: APP_LOGIN_URL,
     highlighted: false,
   },
   {
@@ -29,6 +31,7 @@ const tiers = [
       "Analíticas avanzadas",
     ],
     cta: "Comenzar con Pro",
+    href: DEMO_URL,
     highlighted: true,
   },
   {
@@ -43,6 +46,7 @@ const tiers = [
       "Soporte dedicado 24/7",
     ],
     cta: "Contactar Ventas",
+    href: DEMO_URL,
     highlighted: false,
   },
 ];
@@ -117,12 +121,15 @@ export function Pricing() {
 
               {/* CTA */}
               <a
-                href="#"
+                href={tier.href}
                 className={`mt-auto w-full rounded-[10px] py-3.5 text-center text-[15px] font-semibold transition-colors ${
                   tier.highlighted
                     ? "bg-teal-700 text-white shadow-[0_4px_12px_rgba(15,118,110,0.2)] hover:bg-teal-800"
                     : "border-[1.5px] border-gray-200 bg-white text-slate-900 hover:bg-gray-50"
                 }`}
+                data-analytics-event="cta_demo_click"
+                target={tier.href.startsWith("http") ? "_blank" : undefined}
+                rel={tier.href.startsWith("http") ? "noopener noreferrer" : undefined}
               >
                 {tier.cta}
               </a>

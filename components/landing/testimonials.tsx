@@ -33,7 +33,7 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="bg-gray-50/50 px-6 py-20 lg:px-12 lg:py-24">
+    <section id="testimonios" className="bg-gray-50/50 px-6 py-20 lg:px-12 lg:py-24">
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <div className="mb-14 flex flex-col items-center gap-4">
@@ -41,7 +41,7 @@ export function Testimonials() {
             Testimonios
           </span>
           <h2 className="text-center text-3xl font-extrabold text-slate-900 md:text-4xl lg:text-[44px]">
-            Lo que dicen nuestros clientes
+            Restaurantes en Chile que ya operan con SplitOrder
           </h2>
         </div>
 
