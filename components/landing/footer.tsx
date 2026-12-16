@@ -1,3 +1,6 @@
+import { APP_REGISTER_URL, SUPPORT_EMAIL } from "@/lib/seo";
+import Image from "next/image";
+
 const columns = [
 	{
 		title: "Producto",
@@ -8,16 +11,16 @@ const columns = [
 			{ label: "FAQ", href: "/#faq" },
 		],
 	},
-	{
-		title: "Contacto",
-		links: [
-			{
-				label: "Agendar demo",
-				href: "mailto:ventas@splitorder.cl?subject=Agendar%20demo%20SplitOrder",
-			},
-			{ label: "Iniciar sesión", href: "https://app.splitorder.cl" },
-		],
-	},
+	// {
+	// 	title: "Contacto",
+	// 	links: [
+	// 		{
+	// 			label: "Crear cuenta",
+	// 			href: APP_REGISTER_URL,
+	// 		},
+	// 		{ label: "Iniciar sesión", href: "https://app.splitorder.cl" },
+	// 	],
+	// },
 ];
 
 export function Footer() {
@@ -29,9 +32,10 @@ export function Footer() {
 					{/* Logo + Tagline */}
 					<div className="max-w-70">
 						<div className="mb-4 flex items-center gap-2.5">
-							<div className="flex h-7 w-7 items-center justify-center rounded-md bg-teal-700">
+							<Image src="/favicon.ico" alt="logo" width={35} height={35} />
+							{/* <div className="flex h-7 w-7 items-center justify-center rounded-md bg-teal-700">
 								<span className="text-sm font-extrabold text-white">S</span>
-							</div>
+							</div> */}
 							<span className="text-lg font-bold text-white">SplitOrder</span>
 						</div>
 						<p className="text-sm leading-relaxed text-slate-400">El sistema de gestión de restaurante que divide cuentas y multiplica experiencias.</p>
@@ -64,7 +68,7 @@ export function Footer() {
 				{/* Bottom */}
 				<div className="flex flex-col items-center justify-between gap-4 md:flex-row">
 					<p className="text-[13px] text-slate-500">© 2026 SplitOrder. Todos los derechos reservados.</p>
-					<p className="text-[13px] text-slate-500">Soporte comercial: ventas@splitorder.cl</p>
+					<p className="text-[13px] text-slate-500">Soporte: {SUPPORT_EMAIL}</p>
 				</div>
 			</div>
 		</footer>

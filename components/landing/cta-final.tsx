@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { RetroGrid } from "@/components/ui/retro-grid";
-import { DEMO_URL } from "@/lib/seo";
+import { APP_REGISTER_URL } from "@/lib/seo";
 
 export function CTAFinal() {
 	return (
@@ -13,14 +13,13 @@ export function CTAFinal() {
 					Únete a los restaurantes inteligentes que ya usan SplitOrder para ofrecer una experiencia moderna a sus comensales.
 				</p>
 				<a
-					href={DEMO_URL}
+					href={APP_REGISTER_URL}
 					className="flex items-center gap-2 rounded-xl bg-teal-700 px-10 py-4.5 text-lg font-bold text-white shadow-[0_6px_20px_rgba(15,118,110,0.25)] transition-all hover:bg-teal-800 hover:shadow-[0_8px_28px_rgba(15,118,110,0.35)]"
 					data-analytics-event="cta_demo_click"
 				>
-					Agendar demo comercial
+					Crear cuenta
 					<ArrowRight className="h-5 w-5" />
 				</a>
-				<p className="text-sm text-slate-600">Respuesta en menos de 24 horas habiles</p>
 			</div>
 		</section>
 	);

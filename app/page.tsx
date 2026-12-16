@@ -7,8 +7,9 @@ import { Pricing } from "@/components/landing/pricing";
 import { FAQ } from "@/components/landing/faq";
 import { CTAFinal } from "@/components/landing/cta-final";
 import { Footer } from "@/components/landing/footer";
+import { WhatsAppButton } from "@/components/landing/whatsapp-button";
 import { FAQ_ITEMS } from "@/lib/faq";
-import { APP_LOGIN_URL, DEFAULT_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { APP_LOGIN_URL, DEFAULT_DESCRIPTION, SITE_NAME, SITE_URL, SUPPORT_EMAIL } from "@/lib/seo";
 
 const organizationSchema = {
 	"@context": "https://schema.org",
@@ -20,8 +21,8 @@ const organizationSchema = {
 	contactPoint: [
 		{
 			"@type": "ContactPoint",
-			contactType: "sales",
-			email: "ventas@splitorder.cl",
+			contactType: "customer support",
+			email: SUPPORT_EMAIL,
 			availableLanguage: ["Spanish"],
 			areaServed: "CL",
 		},
@@ -92,6 +93,7 @@ export default function Home() {
 			<FAQ />
 			<CTAFinal />
 			<Footer />
+			{/* <WhatsAppButton /> */}
 		</div>
 	);
 }

@@ -3,7 +3,8 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import Link from "next/link";
-import { APP_LOGIN_URL, DEMO_URL } from "@/lib/seo";
+import { APP_LOGIN_URL, APP_REGISTER_URL } from "@/lib/seo";
+import Image from "next/image";
 
 const navLinks = [
 	{ label: "Cómo funciona", href: "/#como-funciona" },
@@ -20,9 +21,10 @@ export function Header() {
 			<div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-12">
 				{/* Logo */}
 				<Link href="/" className="flex items-center gap-2.5" aria-label="Ir al inicio de SplitOrder">
-					<div className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-700">
+					<Image src="/favicon.ico" alt="logo" width={35} height={35} />
+					{/* <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-700">
 						<span className="text-lg font-extrabold text-white">S</span>
-					</div>
+					</div> */}
 					<span className="text-xl font-bold text-slate-900">SplitOrder</span>
 				</Link>
 
@@ -38,11 +40,11 @@ export function Header() {
 				{/* Desktop Actions */}
 				<div className="hidden items-center gap-3 md:flex">
 					<a
-						href={DEMO_URL}
+						href={APP_REGISTER_URL}
 						className="rounded-lg bg-teal-700 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-teal-800"
 						data-analytics-event="cta_demo_click"
 					>
-						Agendar demo
+						Crear cuenta
 					</a>
 					<a
 						href={APP_LOGIN_URL}
@@ -72,12 +74,12 @@ export function Header() {
 					</nav>
 					<div className="mt-4 flex flex-col gap-3">
 						<a
-							href={DEMO_URL}
+							href={APP_REGISTER_URL}
 							className="rounded-lg bg-teal-700 px-5 py-2.5 text-center text-sm font-semibold text-white"
 							data-analytics-event="cta_demo_click"
 							onClick={() => setMobileOpen(false)}
 						>
-							Agendar demo
+							Crear cuenta
 						</a>
 						<a href={APP_LOGIN_URL} target="_blank" rel="noopener noreferrer" className="text-center text-sm font-medium text-slate-900">
 							Iniciar sesión

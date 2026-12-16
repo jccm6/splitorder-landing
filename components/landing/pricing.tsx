@@ -1,5 +1,5 @@
 import { Check } from "lucide-react";
-import { APP_LOGIN_URL, DEMO_URL } from "@/lib/seo";
+import { APP_LOGIN_URL, APP_REGISTER_URL, SUPPORT_EMAIL } from "@/lib/seo";
 
 const tiers = [
   {
@@ -31,7 +31,7 @@ const tiers = [
       "Analíticas avanzadas",
     ],
     cta: "Comenzar con Pro",
-    href: DEMO_URL,
+    href: APP_REGISTER_URL,
     highlighted: true,
   },
   {
@@ -45,8 +45,8 @@ const tiers = [
       "SLA garantizado",
       "Soporte dedicado 24/7",
     ],
-    cta: "Contactar Ventas",
-    href: DEMO_URL,
+    cta: "Contactar soporte",
+    href: `mailto:${SUPPORT_EMAIL}`,
     highlighted: false,
   },
 ];

@@ -2,7 +2,7 @@ import { ArrowRight, Play, Users } from "lucide-react";
 import { AnimatedGradientText } from "@/components/ui/animated-gradient-text";
 import { BorderBeam } from "@/components/ui/border-beam";
 import { DotPattern } from "@/components/ui/dot-pattern";
-import { APP_LOGIN_URL, DEMO_URL } from "@/lib/seo";
+import { APP_LOGIN_URL, APP_REGISTER_URL, SUPPORT_EMAIL } from "@/lib/seo";
 import Image from "next/image";
 
 export function Hero() {
@@ -34,14 +34,14 @@ export function Hero() {
 				{/* CTAs */}
 				<div className="flex flex-col items-center gap-4 sm:flex-row">
 					<a
-						href={DEMO_URL}
+						href={APP_REGISTER_URL}
 						className="flex items-center gap-2 rounded-[10px] bg-teal-700 px-8 py-4 text-base font-semibold text-white shadow-[0_4px_16px_rgba(15,118,110,0.25)] transition-all hover:bg-teal-800 hover:shadow-[0_6px_20px_rgba(15,118,110,0.35)]"
 						data-analytics-event="cta_demo_click"
 					>
-						Agendar demo
+						Crear cuenta
 						<ArrowRight className="h-4.5 w-4.5" />
 					</a>
-					<a
+					{/* <a
 						href={APP_LOGIN_URL}
 						target="_blank"
 						rel="noopener noreferrer"
@@ -49,7 +49,7 @@ export function Hero() {
 					>
 						Ver plataforma
 						<Play className="h-4.5 w-4.5" />
-					</a>
+					</a> */}
 				</div>
 
 				{/* Screenshot Placeholder */}
@@ -76,7 +76,7 @@ export function Hero() {
 						<p>Usado por restaurantes independientes y cadenas</p>
 					</div>
 					<span className="hidden text-slate-300 md:inline">|</span>
-					<p>Soporte comercial: ventas@splitorder.cl</p>
+					<p>Soporte: {SUPPORT_EMAIL}</p>
 				</div>
 			</div>
 		</section>
