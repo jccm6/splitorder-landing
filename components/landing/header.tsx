@@ -7,10 +7,10 @@ import { APP_LOGIN_URL, APP_REGISTER_URL } from "@/lib/seo";
 import Image from "next/image";
 
 const navLinks = [
-	{ label: "Cómo funciona", href: "/#como-funciona" },
-	{ label: "Características", href: "/#caracteristicas" },
+	{ label: "Cómo funciona", href: "#como-funciona" },
+	{ label: "Características", href: "#caracteristicas" },
 	// { label: "Precios", href: "/#precios" },
-	{ label: "FAQ", href: "/#faq" },
+	{ label: "FAQ", href: "#faq" },
 ];
 
 export function Header() {
@@ -20,7 +20,7 @@ export function Header() {
 		<header className="sticky top-0 z-50 w-full border-b border-gray-200/60 bg-white/90 backdrop-blur-md">
 			<div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-12">
 				{/* Logo */}
-				<Link href="/" className="flex items-center gap-2.5" aria-label="Ir al inicio de SplitOrder">
+				<Link href="/v1" className="flex items-center gap-2.5" aria-label="Ir al inicio de SplitOrder">
 					<Image src="/favicon.ico" alt="logo" width={35} height={35} />
 					{/* <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-700">
 						<span className="text-lg font-extrabold text-white">S</span>

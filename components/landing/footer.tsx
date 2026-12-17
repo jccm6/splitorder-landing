@@ -5,10 +5,10 @@ const columns = [
 	{
 		title: "Producto",
 		links: [
-			{ label: "Cómo funciona", href: "/#como-funciona" },
-			{ label: "Características", href: "/#caracteristicas" },
+			{ label: "Cómo funciona", href: "#como-funciona" },
+			{ label: "Características", href: "#caracteristicas" },
 			// { label: "Precios", href: "/#precios" },
-			{ label: "FAQ", href: "/#faq" },
+			{ label: "FAQ", href: "#faq" },
 		],
 	},
 	// {
